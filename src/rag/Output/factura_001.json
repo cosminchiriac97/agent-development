@@ -1,0 +1,39 @@
+[
+  {
+    "chunk": "FACTURA FISCALA\nNr. FV-2024-001\nData: 15.03.2024\n\nFURNIZOR:\nSC TechPro Solutions SRL\nCUI: RO12345678\nJ40/1234/2020\nStr. Victoriei nr. 45, Sector 1, București\nCont IBAN: RO49AAAA1B31007593840000\n\nCLIENT:\nSC Digital Services SRL\nCUI: RO87654321\nJ40/5678/2019\nBd. Unirii nr. 12, Sector 3, București",
+    "metadata": {
+      "numar": "FV-2024-001",
+      "data": "2024-03-15",
+      "client": "SC Digital Services SRL",
+      "furnizor": "SC TechPro Solutions SRL",
+      "total": 0.0,
+      "produse": []
+    }
+  },
+  {
+    "chunk": "PRODUSE/SERVICII:\n--------------------------------------------------------------------------------\nNr. | Denumire                        | UM   | Cantitate | Preț unitar | Valoare\n--------------------------------------------------------------------------------\n1   | Laptop Dell Latitude 5540       | buc  | 2         | 4.500,00    | 9.000,00\n2   | Monitor LG 27\" 4K               | buc  | 4         | 1.200,00    | 4.800,00\n3   | Tastatură mecanică Logitech     | buc  | 4         | 350,00      | 1.400,00\n--------------------------------------------------------------------------------",
+    "metadata": {
+      "numar": "n/a",
+      "data": "n/a",
+      "client": "n/a",
+      "furnizor": "n/a",
+      "total": 15200.0,
+      "produse": [
+        "Laptop Dell Latitude 5540",
+        "Monitor LG 27\" 4K",
+        "Tastatură mecanică Logitech"
+      ]
+    }
+  },
+  {
+    "chunk": "SUBTOTAL:                                                         15.200,00 RON\nTVA (19%):                                                         2.888,00 RON\n--------------------------------------------------------------------------------\nTOTAL DE PLATĂ:                                                   18.088,00 RON\n\nTermen de plată: 30 zile de la emitere\nModalitate de plată: Transfer bancar\n\nÎntocmit de: Maria Ionescu\nSemnătura furnizor: _________________",
+    "metadata": {
+      "numar": "null",
+      "data": "null",
+      "client": "null",
+      "furnizor": "null",
+      "total": 18088.0,
+      "produse": []
+    }
+  }
+]

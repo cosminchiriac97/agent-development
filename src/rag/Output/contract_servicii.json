@@ -1,0 +1,76 @@
+[
+  {
+    "chunk": "CONTRACT DE PRESTĂRI SERVICII IT\nNr. CS-2024-015\nData încheierii: 01.03.2024\n\nI. PĂRȚILE CONTRACTANTE\n\n1.1 PRESTATOR:\nSC CloudTech Services SRL\nCUI: RO11223344\nJ40/1122/2019\nSediul: Str. Inovației nr. 25, Sector 2, București\nReprezentant legal: Andrei Georgescu, Director General\nTel: +40 21 123 4567\nEmail: contact@cloudtech.ro\n\n1.2 BENEFICIAR:\nSC Manufacturing Pro SRL\nCUI: RO55667788\nJ35/4455/2017\nSediul: Str. Industrială nr. 100, Brașov\nReprezentant legal: Elena Dumitrescu, Administrator\nTel: +40 268 987 654\nEmail: office@manufacturingpro.ro\n\nII. OBIECTUL CONTRACTULUI",
+    "metadata": {
+      "numar": "CS-2024-015",
+      "data_incheiere": "01.03.2024",
+      "prestator": "SC CloudTech Services SRL",
+      "beneficiar": "SC Manufacturing Pro SRL",
+      "valoare": 0.0,
+      "durata_luni": 0,
+      "obligatii_prestator": []
+    }
+  },
+  {
+    "chunk": "II. OBIECTUL CONTRACTULUI\n\n2.1 Prestatorul se obligă să furnizeze Beneficiarului următoarele servicii IT:\n- Implementare sistem ERP pentru managementul producției\n- Migrare date din sistemul vechi\n- Configurare și personalizare module\n- Suport tehnic și mentenanță\n\nIII. VALOAREA CONTRACTULUI\n\n3.1 Valoarea totală a contractului: 45.000,00 EUR (fără TVA)\n3.2 TVA (19%): 8.550,00 EUR\n3.3 Valoare totală cu TVA: 53.550,00 EUR\n\n3.4 Plata se efectuează în 3 tranșe:\n- 40% la semnarea contractului: 21.420,00 EUR\n- 40% la finalizarea implementării: 21.420,00 EUR\n- 20% la recepția finală: 10.710,00 EUR\n\nIV. DURATA CONTRACTULUI\n\n4.1 Durata contractului: 6 luni\n4.2 Data începerii: 01.03.2024\n4.3 Data finalizării: 31.08.2024\n\nV. OBLIGAȚIILE PRESTATORULUI",
+    "metadata": {
+      "numar": "n/a",
+      "data_incheiere": "01.03.2024",
+      "prestator": "n/a",
+      "beneficiar": "n/a",
+      "valoare": 266500.0,
+      "durata_luni": 6,
+      "obligatii_prestator": [
+        "Implementare sistem ERP pentru managementul producției",
+        "Migrare date din sistemul vechi",
+        "Configurare și personalizare module",
+        "Suport tehnic și mentenanță"
+      ]
+    }
+  },
+  {
+    "chunk": "V. OBLIGAȚIILE PRESTATORULUI\n\n5.1 Prestatorul se obligă să:\n- Analizeze cerințele și procesele de business ale Beneficiarului\n- Configureze și personalizeze sistemul ERP conform specificațiilor\n- Migreze datele existente cu verificarea integrității\n- Asigure training pentru utilizatori (minimum 40 ore)\n- Furnizeze documentație tehnică și manuale de utilizare\n- Asigure suport tehnic în perioada de garanție (12 luni)\n- Respecte termenele de livrare agreate\n- Păstreze confidențialitatea informațiilor primite\n\nVI. OBLIGAȚIILE BENEFICIARULUI",
+    "metadata": {
+      "numar": "null",
+      "data_incheiere": "null",
+      "prestator": "null",
+      "beneficiar": "null",
+      "valoare": 0.0,
+      "durata_luni": 0,
+      "obligatii_prestator": [
+        "Analizeze cerințele și procesele de business ale Beneficiarului",
+        "Configureze și personalizeze sistemul ERP conform specificațiilor",
+        "Migreze datele existente cu verificarea integrității",
+        "Asigure training pentru utilizatori (minimum 40 ore)",
+        "Furnizeze documentație tehnică și manuale de utilizare",
+        "Asigure suport tehnic în perioada de garanție (12 luni)",
+        "Respecte termenele de livrare agreate",
+        "Păstreze confidențialitatea informațiilor primite"
+      ]
+    }
+  },
+  {
+    "chunk": "VI. OBLIGAȚIILE BENEFICIARULUI\n\n6.1 Beneficiarul se obligă să:\n- Furnizeze toate informațiile necesare implementării\n- Asigure accesul la infrastructura IT existentă\n- Desemneze o echipă de proiect pentru colaborare\n- Efectueze plățile conform graficului stabilit\n- Participe la sesiunile de training și testare\n\nVII. DISPOZIȚII FINALE\n\n7.1 Litigiile se vor soluționa pe cale amiabilă sau prin instanțele competente din București.\n7.2 Modificările contractului se fac numai prin act adițional.\n\nÎncheiat astăzi, 01.03.2024, în 2 exemplare originale.\n\nPRESTATOR:                              BENEFICIAR:\nSC CloudTech Services SRL               SC Manufacturing Pro SRL\nAndrei Georgescu                        Elena Dumitrescu\nDirector General                        Administrator",
+    "metadata": {
+      "numar": "N/A",
+      "data_incheiere": "01.03.2024",
+      "prestator": "SC CloudTech Services SRL",
+      "beneficiar": "SC Manufacturing Pro SRL",
+      "valoare": 0.0,
+      "durata_luni": 0,
+      "obligatii_prestator": []
+    }
+  },
+  {
+    "chunk": "_________________                       _________________\n(semnătura și ștampila)                 (semnătura și ștampila)",
+    "metadata": {
+      "numar": "null",
+      "data_incheiere": "null",
+      "prestator": "null",
+      "beneficiar": "null",
+      "valoare": 0.0,
+      "durata_luni": 0,
+      "obligatii_prestator": []
+    }
+  }
+]

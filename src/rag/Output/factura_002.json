@@ -1,0 +1,41 @@
+[
+  {
+    "chunk": "FACTURA FISCALA\nNr. FV-2024-002\nData: 22.03.2024\n\nFURNIZOR:\nSC WebDev Expert SRL\nCUI: RO23456789\nJ40/2345/2021\nStr. Progresului nr. 78, Cluj-Napoca\nCont IBAN: RO62BRDE445SV00123456789\n\nCLIENT:\nSC Retail Plus SRL\nCUI: RO34567890\nJ12/3456/2018\nStr. Comercială nr. 5, Timișoara",
+    "metadata": {
+      "numar": "FV-2024-002",
+      "data": "2024-03-22",
+      "client": "SC Retail Plus SRL",
+      "furnizor": "SC WebDev Expert SRL",
+      "total": 0.0,
+      "produse": []
+    }
+  },
+  {
+    "chunk": "SERVICII PRESTATE:\n--------------------------------------------------------------------------------\nNr. | Descriere serviciu                          | Cantitate | Preț    | Valoare\n--------------------------------------------------------------------------------\n1   | Dezvoltare website e-commerce               | 1         | 8.500,00| 8.500,00\n2   | Integrare sistem de plăți online            | 1         | 2.000,00| 2.000,00\n3   | Configurare hosting și domeniu (1 an)       | 1         | 450,00  | 450,00\n4   | Training utilizare platformă (8 ore)        | 8         | 150,00  | 1.200,00\n5   | Mentenanță lunară (3 luni)                  | 3         | 300,00  | 900,00\n--------------------------------------------------------------------------------",
+    "metadata": {
+      "numar": "null",
+      "data": "null",
+      "client": "null",
+      "furnizor": "null",
+      "total": 13050.0,
+      "produse": [
+        "Dezvoltare website e-commerce",
+        "Integrare sistem de plăți online",
+        "Configurare hosting și domeniu (1 an)",
+        "Training utilizare platformă (8 ore)",
+        "Mentenanță lunară (3 luni)"
+      ]
+    }
+  },
+  {
+    "chunk": "SUBTOTAL:                                                         13.050,00 RON\nTVA (19%):                                                         2.479,50 RON\n--------------------------------------------------------------------------------\nTOTAL DE PLATĂ:                                                   15.529,50 RON\n\nPerioada prestării: 01.02.2024 - 20.03.2024\nTermen de plată: 15 zile de la emitere\nModalitate de plată: Transfer bancar\n\nFactură emisă de: Alexandru Popa\nSemnătura furnizor: _________________",
+    "metadata": {
+      "numar": "null",
+      "data": "null",
+      "client": "null",
+      "furnizor": "Alexandru Popa",
+      "total": 15529.5,
+      "produse": []
+    }
+  }
+]

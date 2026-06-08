@@ -1,0 +1,42 @@
+[
+  {
+    "chunk": "numar: FV-2024-001\ndata: 15.03.2024\nfurnizor: SC TechPro Solutions SRL\nclient: SC Digital Services SRL\ndescriere: Echipamente IT (laptopuri și monitoare)\nsubtotal: 15200.00\ntva: 2888.00\ntotal: 18088.00\nstatus: platita\nnumar: FV-2024-002\ndata: 22.03.2024\nfurnizor: SC WebDev Expert SRL\nclient: SC Retail Plus SRL\ndescriere: Dezvoltare website e-commerce\nsubtotal: 13050.00\ntva: 2479.50\ntotal: 15529.50\nstatus: in_asteptare\nnumar: FV-2024-003\ndata: 25.03.2024\nfurnizor: SC CloudTech Services SRL\nclient: SC Manufacturing Pro SRL\ndescriere: Servicii implementare ERP - Tranșa 1\nsubtotal: 15126.05\ntva: 2873.95\ntotal: 18000.00\nstatus: platita\nnumar: FV-2024-004\ndata: 28.03.2024\nfurnizor: SC DataSoft SRL\nclient: SC Logistics Hub SRL\ndescriere: Licențe software management depozit\nsubtotal: 8500.00",
+    "metadata": {
+      "numar": "FV-2024-001",
+      "data": "2024-03-15",
+      "client": "SC Digital Services SRL",
+      "furnizor": "SC TechPro Solutions SRL",
+      "total": 18088.0,
+      "produse": [
+        "laptopuri",
+        "monitoare"
+      ]
+    }
+  },
+  {
+    "chunk": "client: SC Logistics Hub SRL\ndescriere: Licențe software management depozit\nsubtotal: 8500.00\ntva: 1615.00\ntotal: 10115.00\nstatus: in_asteptare\nnumar: FV-2024-005\ndata: 01.04.2024\nfurnizor: SC Strategy Advisors SRL\nclient: SC GreenEnergy Solutions SRL\ndescriere: Servicii consultanță - Avans\nsubtotal: 14000.00\ntva: 2660.00\ntotal: 16660.00\nstatus: platita\nnumar: FV-2024-006\ndata: 05.04.2024\nfurnizor: SC NetworkPro SRL\nclient: SC FinanceFirst SRL\ndescriere: Echipamente rețea și configurare\nsubtotal: 22450.00\ntva: 4265.50\ntotal: 26715.50\nstatus: restanta\nnumar: FV-2024-007\ndata: 10.04.2024\nfurnizor: SC CyberSec Solutions SRL\nclient: SC BankSecure SA\ndescriere: Audit securitate IT\nsubtotal: 35000.00\ntva: 6650.00\ntotal: 41650.00\nstatus: in_asteptare\nnumar: FV-2024-008\ndata: 12.04.2024",
+    "metadata": {
+      "numar": "FV-2024-005",
+      "data": "2024-04-01",
+      "client": "SC Logistics Hub SRL",
+      "furnizor": "SC Strategy Advisors SRL",
+      "total": 10115.0,
+      "produse": [
+        "Licențe software management depozit"
+      ]
+    }
+  },
+  {
+    "chunk": "tva: 6650.00\ntotal: 41650.00\nstatus: in_asteptare\nnumar: FV-2024-008\ndata: 12.04.2024\nfurnizor: SC PrintMaster SRL\nclient: SC MediaGroup SRL\ndescriere: Servicii tipărire materiale marketing\nsubtotal: 4200.00\ntva: 798.00\ntotal: 4998.00\nstatus: platita\nnumar: FV-2024-009\ndata: 15.04.2024\nfurnizor: SC TechPro Solutions SRL\nclient: SC HealthCare Plus SRL\ndescriere: Servere și echipamente stocare\nsubtotal: 67500.00\ntva: 12825.00\ntotal: 80325.00\nstatus: in_asteptare\nnumar: FV-2024-010\ndata: 18.04.2024\nfurnizor: SC WebDev Expert SRL\nclient: SC TravelTime SRL\ndescriere: Aplicație mobilă rezervări\nsubtotal: 24000.00\ntva: 4560.00\ntotal: 28560.00\nstatus: restanta",
+    "metadata": {
+      "numar": "FV-2024-008",
+      "data": "2024-04-12",
+      "client": "SC MediaGroup SRL",
+      "furnizor": "SC PrintMaster SRL",
+      "total": 4998.0,
+      "produse": [
+        "Servicii tipărire materiale marketing"
+      ]
+    }
+  }
+]
